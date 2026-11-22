@@ -1,0 +1,27 @@
+{
+  "command": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "app.ps1"
+  ],
+  "expected": {
+    "groups": [
+      {
+        "seconds": 12,
+        "tests": [
+          "integration",
+          "unit"
+        ]
+      },
+      {
+        "seconds": 13,
+        "tests": [
+          "search",
+          "parse",
+          "report"
+        ]
+      }
+    ]
+  }
+}

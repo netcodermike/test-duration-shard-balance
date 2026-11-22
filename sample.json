@@ -1,0 +1,10 @@
+{
+  "shards": 2,
+  "tests": {
+    "unit": 3,
+    "report": 2,
+    "search": 7,
+    "integration": 9,
+    "parse": 4
+  }
+}
