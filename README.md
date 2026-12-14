@@ -14,7 +14,7 @@ pwsh -NoProfile -File app.ps1 sample.json
 
 Replace `sample.json` with a JSON file following the same structure. The app prints a JSON report to standard output.
 
-Durations are whole seconds. The planner assigns longest tests first to the shard with the lightest load. It reports a heuristic schedule.
+Provide durations as non-negative, whole JSON numbers in seconds. The planner assigns longest tests first to the shard with the lightest load. The load of the longest shard estimates runtime when shards run in parallel. The spread shows how far apart the longest and shortest shards are, including empty shards.
 
 ## Verify
 
